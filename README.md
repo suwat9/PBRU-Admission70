@@ -1,2 +1,2 @@
 # PBRU-Admission70
-Dashboard
+[PBRU Admission 70](pbru-admission70-dashboard.html)
